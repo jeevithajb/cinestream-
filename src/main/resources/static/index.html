@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineStream - Movie Streaming</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #101010;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 6%;
+            background: #080808;
+        }
+
+        .logo {
+            color: #e50914;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        .hero {
+            padding: 100px 7%;
+            background: linear-gradient(90deg, #101010, #351010);
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            color: #ccc;
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        button {
+            background: #e50914;
+            color: white;
+            border: none;
+            padding: 13px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .movies {
+            padding: 35px 6%;
+        }
+
+        .movies h2 {
+            margin-bottom: 25px;
+        }
+
+        .movie-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+        }
+
+        .movie {
+            background: #222;
+            border-radius: 8px;
+            overflow: hidden;
+            padding-bottom: 15px;
+        }
+
+        .movie img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+        }
+
+        .movie h3 {
+            padding: 12px;
+        }
+
+        .movie p {
+            color: #aaa;
+            padding: 0 12px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #080808;
+            color: #aaa;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">CineStream</div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#movies">Movies</a>
+        <a href="#categories">Categories</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Unlimited Movies. Endless Entertainment.</h1>
+
+    <p>Discover your favourite movies and enjoy entertainment anytime.</p>
+
+    <button onclick="document.getElementById('movies').scrollIntoView()">
+        Explore Movies
+    </button>
+</section>
+
+<section class="movies" id="movies">
+    <h2>Popular Movies</h2>
+
+    <div class="movie-list">
+
+        <div class="movie">
+            <img src="https://placehold.co/300x400/222/white?text=Action+Movie" alt="Action movie">
+            <h3>Action Movie</h3>
+            <p>Action | 2025</p>
+        </div>
+
+        <div class="movie">
+            <img src="https://placehold.co/300x400/333/white?text=Comedy+Movie" alt="Comedy movie">
+            <h3>Comedy Movie</h3>
+            <p>Comedy | 2025</p>
+        </div>
+
+        <div class="movie">
+            <img src="https://placehold.co/300x400/444/white?text=Thriller" alt="Thriller movie">
+            <h3>Thriller Movie</h3>
+            <p>Thriller | 2025</p>
+        </div>
+
+        <div class="movie">
+            <img src="https://placehold.co/300x400/555/white?text=Romance" alt="Romantic movie">
+            <h3>Romantic Movie</h3>
+            <p>Romance | 2025</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 CineStream. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

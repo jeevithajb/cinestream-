@@ -1,0 +1,20 @@
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: cinestream
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: cinestream
+  template:
+    metadata:
+      labels:
+        app: cinestream
+    spec:
+      containers:
+        - name: cinestream
+          image: jeevitha015/cinestream:1.0
+          ports:
+            - containerPort: 8081

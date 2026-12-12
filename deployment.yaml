@@ -15,6 +15,6 @@ spec:
     spec:
       containers:
         - name: cinestream
-          image: jeevitha015/cinestream:1.0
+          image: jeevitha015/cinestream:latest
           ports:
             - containerPort: 8081

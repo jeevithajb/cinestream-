@@ -41,6 +41,14 @@ pipeline {
                 }
             }
         }
+        stage('Deploy to Kubernetes') {
+    steps {
+        sh '''
+            kubectl --kubeconfig=/var/jenkins_home/.kube/config set image deployment/cinestream cinestream=jeevitha015/cinestream:latest
+            kubectl --kubeconfig=/var/jenkins_home/.kube/config rollout status deployment/cinestream
+        '''
+    }
+}
     }
 
     post {
